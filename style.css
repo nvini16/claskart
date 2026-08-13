@@ -1,0 +1,121 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+body{
+    background-color: rgb(255, 0, 0);
+    padding: 0 50px 10px 50px;
+}
+
+.sense{
+    background-image: url('./assets/background-boas-vindas.png');
+    background-repeat: no-repeat;
+    border-radius: 30px;
+        border: 5px solid #350101ce;
+        margin-top: 10px;
+
+}
+
+header{
+    background-color: rgba(0, 0, 0, 0.068);
+    border-radius: 30px 30px 0 0 ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0 0 0;
+    padding: 5px 10px 5px 10px;
+
+}
+
+header, span{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+header, a{
+    text-decoration: none;
+    color: antiquewhite;
+    font-size: 15px;
+    transition: 1s;
+}
+
+.a-header{
+    color: aliceblue;
+}
+
+.a-header:hover{
+    transform: scaleY(1.1);
+    border-bottom: 2px solid #ff0000;
+}
+
+header, ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+
+
+main{
+    background-color: rgba(0, 0, 0, 0.075);
+    display: flex;
+    justify-content: center;
+    align-items: centers ;
+    border-radius: 0 0 30px 30px;
+}
+
+.boas-vindas{
+    display: flex;
+    gap: 30px;
+
+}
+
+.section1, h1, p{
+    color: antiquewhite;
+    padding: 10px;
+}
+
+h1{
+    border-bottom: 2px solid #ff0000;
+
+}
+
+.section1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  
+    align-items: center;
+}
+
+.section2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.section2, button{
+    border: none;
+    padding: 10px;
+    color: #ff0000;
+    background-color: rgba(0, 0, 0, 0.075);
+    border-radius: 20px;
+    transition: 1s;
+}
+
+button:hover{
+    border: solid 1px #ff0000;
+    border-radius: 20px;
+    transform: scale(1.1);
+    color: #fdfbfb;
+    background-color: #ff000070;
+
+
+
+
+}
